@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+
+# Dataset (large binary files — add your own)
+dataset/*/
+!dataset/*/.gitkeep
+
+# Trained models (regenerate locally)
+models/*.pkl
+
+# Attendance records (optional — include sample only)
+attendance_records/
+!attendance_records/attendance_sample.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
